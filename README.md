@@ -56,9 +56,6 @@ I believe that great technology isn't just about how it works, but also about ho
   <img src="https://cdn.simpleicons.org/vercel/FFFFFF" alt="Vercel" width="48" height="48" />
 </p>
 
-## 🔗 Connect with Me
-<p align="center" icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIN" width="40" height="40" style="margin: 0 8px;"/></a> <a href="multi.com" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" style="margin: 0 8px;"/></a></p>
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/heatmap?username=ramsputranloy&theme=github-dark&mode=dark" />
   <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=ramsputranloy&theme=github-dark&mode=dark" />
