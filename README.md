@@ -41,7 +41,7 @@ I believe that great technology isn't just about how it works, but also about ho
   &nbsp;&nbsp;&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React" width="48" height="48" />
   &nbsp;&nbsp;&nbsp;&nbsp;
-  <img  src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/threejs/threejs-original.svg" alt="Three.js" width="48" height="48" />
+  <img  src="./ThreeJS.png" alt="Three.js" width="48" height="48" />
   &nbsp;&nbsp;&nbsp;&nbsp;
   <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="48" height="48" />
 </p>⚙️Backend Development & API
