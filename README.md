@@ -47,11 +47,11 @@ I believe that great technology isn't just about how it works, but also about ho
 </p>⚙️Backend Development & API
 
 <p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="Node.js" width="48" height="48" />
+  <img src="./NodeJS.svg" alt="Node.js" width="48" height="48" />
   &nbsp;&nbsp;&nbsp;&nbsp;
-  <img src=<img src="https://cdn.simpleicons.org/express/ffffff" alt="Express.js" width="48" height="48" />
+  <img src="./express-white.svg" alt="Express.js" width="48" height="48" />
   &nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/googlegemini/8E75B2" alt="Google Gemini API" width="48" height="48" />
+  <img src="./gemini.svg" alt="Google Gemini API" width="48" height="48" />
 </p>«🔧Development & Deployment
 
 <p align="center">
