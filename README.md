@@ -15,7 +15,8 @@
   </a>
 </div>
 
-## 📌 About Me - 💡 <em>I'm Rama Putra, a Junior Programmer and creative enthusiast from Manado, Indonesia. I'm passionate about building digital experiences through programming, visual design, and creative technology. I enjoy exploring new technologies, experimenting with ideas, and turning concepts into functional and meaningful projects. My interests include web development, interactive 3D experiences, UI/UX design, and artificial intelligence. I believe that great technology isn't just about how it works, but also about how it makes people experience it.</em>
+## 📌 About Me - 💡 
+<em>I'm Rama Putra, a Junior Programmer and creative enthusiast from Manado, Indonesia. I'm passionate about building digital experiences through programming, visual design, and creative technology. I enjoy exploring new technologies, experimenting with ideas, and turning concepts into functional and meaningful projects. My interests include web development, interactive 3D experiences, UI/UX design, and artificial intelligence. I believe that great technology isn't just about how it works, but also about how it makes people experience it.</em>
 
 
 🛠️ Languages & Tools
