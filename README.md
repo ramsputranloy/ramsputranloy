@@ -25,7 +25,7 @@
   "interest": ["Website Development"],
   "School": ["Tikala Adventist School"],
   "Level": ["Junior High School"],
-  "Status": ["Student & Freelancer"}
+  "Status": ["Student & Freelancer"],
   "Company": ["alphacast.id", "Outline Studio"],
   "Languages":["JavaScript", "Python", "TypeScript"],
   "frameworks": ["ReactJS", "React Native", "Tailwind", "Three.js"],
