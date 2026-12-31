@@ -66,6 +66,9 @@ I believe that great technology isn't just about how it works, but also about ho
 ## 🌐 Connect With Me
 
 <p align="center">
+ <a href="https://wa.me/6285398920043">
+  <img src="https://img.shields.io/badge/WhatsApp-Contact-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"/>
+ </a>
   <a href="https://github.com/ramsputranloy">
     <img src="https://img.shields.io/badge/GitHub-ramsputranloy-181717?style=for-the-badge&logo=github"/>
   </a>
