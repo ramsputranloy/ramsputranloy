@@ -63,6 +63,17 @@ I believe that great technology isn't just about how it works, but also about ho
   <img src="https://cdn.simpleicons.org/vercel/FFFFFF" alt="Vercel" width="48" height="48" />
 </p>
 
+## 🌐 Connect With Me
+
+<p align="center">
+  <a href="https://github.com/ramsputranloy">
+    <img src="https://img.shields.io/badge/GitHub-KethanSaiV-181717?style=for-the-badge&logo=github"/>
+  </a>
+  <a href="mailto:outlinestudio.com@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Let's%20Connect-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
+</p>
+
 
 <div align="center">
   <!---->
