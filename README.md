@@ -7,9 +7,12 @@
 
 <!-- Futuristic Welcome Header -->
 <div align="center">
-<a href="https://github.com/ramsputranloy"><img src="https://img.shields.io/static/v1?label=&labelColor=505050&message=GitHub&color=%23181717&style=flat&logo=github&logoColor=%23FFFFFF" alt="GitHub Badge"/></a>
-<a href="https://www.instagram.com/striaputrangngloy"><img src="https://img.shields.io/static/v1?label=&labelColor=505050&message=Instagram&color=%23181717&style=flat&logo=instagram&logoColor=%23FFFFFF" alt="Instagram Badge"/></a>
-<br>
+  <a href="https://github.com/ramsputranloy">
+    <img src="https://img.shields.io/static/v1?label=&labelColor=505050&message=GitHub&color=%23181717&style=for-the-badge&logo=github&logoColor=%23FFFFFF" alt="GitHub Badge"/>
+  </a>
+  <a href="https://www.instagram.com/striaputrangngloy">
+    <img src="https://img.shields.io/static/v1?label=&labelColor=505050&message=Instagram&color=%23181717&style=for-the-badge&logo=instagram&logoColor=%23FFFFFF" alt="Instagram Badge"/>
+  </a>
 </div>
 
 ## 📌 About Me
