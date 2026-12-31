@@ -19,7 +19,7 @@ I believe that great technology isn't just about how it works, but also about ho
 
 🛠️ Languages & Tools
 
-«Programming Languages»
+💻 Programming Languages»
 
 <p align="center">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript" width="48" height="48" />
@@ -39,12 +39,12 @@ I believe that great technology isn't just about how it works, but also about ho
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="Node.js" width="48" height="48" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" alt="Express.js" width="48" height="48" />
   <img src="https://cdn.simpleicons.org/googlegemini/8E75B2" alt="Google Gemini API" width="48" height="48" />
-</p>«Development Tools & Deployment»
+</p>«🔧Development & Deployment
 
 <p align="center">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vitejs/vitejs-original.svg" alt="Vite" width="48" height="48" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git" width="48" height="48" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="GitHub" width="48" height="48" />
+  <img src="https://cdn.simpleicons.org/github/FFFFFF" height="60" alt="GitHub" alt="GitHub" width="48" height="48" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" alt="Visual Studio Code" width="48" height="48" />
   <img src="https://cdn.simpleicons.org/vercel/FFFFFF" alt="Vercel" width="48" height="48" />
 </p>
