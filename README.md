@@ -17,8 +17,8 @@
 
 ## 🤷‍♂️ Whoami
 
-```javascript
- const about={
+```json
+{
   "name": "Rama Putra",
   "role": "Junior Programmer & Website Developer",
   "specialization": "Front End Engineer",
@@ -33,9 +33,7 @@
   "frameworks": ["ReactJS", "React Native", "Tailwind", "Three.js"],
   "Backend_api": ["Node.js", "Express.js", "Gemini API KEY"]
   "Tools": ["visual studio code", "OpenCode", "Codex", "Git", "Github", "Vite", "Vercel"]
-};
-
-export default about;
+}
 ```
 ## 🛠️ Languages & Tools
 
