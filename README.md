@@ -24,11 +24,8 @@
   "School": ["Tikala Adventist School"],
   "frameworks": ["ReactJS", "React Native", "Tailwind", "others"]
 }
-``` 
-
-
-
-🛠️ Languages & Tools
+```
+## 🛠️ Languages & Tools
 
 💻 Programming Languages»
 
