@@ -3,7 +3,7 @@
  Full Stack Website Engineer | Studying at Tikala Adventist School | Based in Manado
 </h3>
 
-<img src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExNTlid2ZkN2ozYWdtbmM1NXI2bW5vczZianVhYnNieWJ6MzQ1ZmU2ZCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/xWMPYx55WNhX136T0V/giphy.gif" alt="Banner" width="100%" />
+<img src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExa3VvbHdmYTNwendydmZtZW1vanRiYTl2enBxd3c0bWFqZng2YzBhdSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/j3OL6mSc2FeV0UHMDg/giphy.gif"  alt="Banner" width="100%" />
 
 <!-- Futuristic Welcome Header -->
 <div align="center">
