@@ -19,10 +19,17 @@
 
 ```json
 {
-  "name": "Rama putra",
-  "title": "Lazy Programmer",
+  "name": "Rama Putra",
+  "role": "Junior Programmer, & Full Stack Website Engineer",
+  "location": "Based In Manado, Sulawesi Utara, Indonesia",
+  "interest": ["Website Development"],
   "School": ["Tikala Adventist School"],
-  "frameworks": ["ReactJS", "React Native", "Tailwind", "others"]
+  "Level": ["Junior High School"],
+  "Status": ["Student & Freelancer"}
+  "Company": ["alphacast.id", "Outline Studio"],
+  "Languages":["JavaScript", "Python", "TypeScript"],
+  "frameworks": ["ReactJS", "React Native", "Tailwind", "Three.js"],
+  "Backend & API": ["Node.js", "Express.js", "Gemini API KEY"]
 }
 ```
 ## 🛠️ Languages & Tools
