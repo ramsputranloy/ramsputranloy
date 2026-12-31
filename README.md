@@ -1,5 +1,7 @@
 <h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm ramssputra</h1>
-<h2 align="center">Full Stack Website Engineer, Based in Manado</h2>
+<h3 align="center">
+ Full Stack Wwebsite Engineer | Based in Manado
+</h3>
 
 <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
