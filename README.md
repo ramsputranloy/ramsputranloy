@@ -67,10 +67,10 @@ I believe that great technology isn't just about how it works, but also about ho
 
 <p align="center">
   <a href="https://github.com/ramsputranloy">
-    <img src="https://img.shields.io/badge/GitHub-KethanSaiV-181717?style=for-the-badge&logo=github"/>
+    <img src="https://img.shields.io/badge/GitHub-ramsputranloy-181717?style=for-the-badge&logo=github"/>
   </a>
   <a href="mailto:outlinestudio.com@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Let's%20Connect-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+    <img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
 </p>
 
