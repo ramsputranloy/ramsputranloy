@@ -1,8 +1,9 @@
 <h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm ramssputra</h1>
-<!-- Futuristic Welcome Header -->
-
+<h1 align="center">FUll Stack Website Engineer, Based in Manado</h1>
 
 <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
+
+<!-- Futuristic Welcome Header -->
 <div align="center">
 <a href="https://github.com/ramsputranloy"><img src="https://img.shields.io/static/v1?label=&labelColor=505050&message=GitHub&color=%23181717&style=flat&logo=github&logoColor=%23FFFFFF" alt="GitHub Badge"/></a>
 <a href="https://www.instagram.com/striaputrangngloy"><img src="https://img.shields.io/static/v1?label=&labelColor=505050&message=Instagram&color=%23181717&style=flat&logo=instagram&logoColor=%23FFFFFF" alt="Instagram Badge"/></a>
