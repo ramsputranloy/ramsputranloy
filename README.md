@@ -41,11 +41,6 @@ I believe that great technology isn't just about how it works, but also about ho
   <img src="https://cdn.simpleicons.org/vercel/FFFFFF" alt="Vercel" width="48" height="48" />
 </p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/heatmap?username=ramsputranloy&theme=github-dark&mode=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=ramsputranloy&theme=github-dark&mode=dark" />
-  <img alt="github-snake" src="https://www.gitskins.com/api/section/heatmap?username=ramsputranloy&theme=github-dark&mode=dark" />
-</picture>
 
 <div align="center">
   <!---->
