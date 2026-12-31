@@ -20,7 +20,9 @@
 ```json
 {
   "name": "Rama Putra",
-  "role": "Junior Programmer, & Full Stack Website Engineer",
+  "role": "Junior Programmer & Website Developer",
+  "specialization": "Front End Engineer",
+  "currently_learning": "Backend Development", "TypeScript",
   "location": "Based In Manado, Sulawesi Utara, Indonesia",
   "interest": ["Website Development"],
   "School": ["Tikala Adventist School"],
@@ -29,7 +31,8 @@
   "Company": ["alphacast.id", "Outline Studio"],
   "Languages":["JavaScript", "Python", "TypeScript"],
   "frameworks": ["ReactJS", "React Native", "Tailwind", "Three.js"],
-  "Backend & API": ["Node.js", "Express.js", "Gemini API KEY"]
+  "Backend_api": ["Node.js", "Express.js", "Gemini API KEY"]
+  "Tools": ["visual studio code", "OpenCode", "Codex", "Git", "Github", "Vite", "Vercel"],
 }
 ```
 ## 🛠️ Languages & Tools
