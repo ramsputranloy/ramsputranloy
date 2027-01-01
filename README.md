@@ -32,7 +32,7 @@
   "Languages":["JavaScript", "Python", "TypeScript"],
   "frameworks": ["ReactJS", "React Native", "Tailwind", "Three.js"],
   "Backend_api": ["Node.js", "Express.js", "Gemini API KEY"]
-  "Tools": ["visual studio code", "OpenCode", "Codex", "Git", "Github", "Vite", "Vercel"]
+  "Tools": ["Visual Studio Code", "OpenCode", "Codex", "Git", "Github", "Vite", "Vercel"]
 }
 ```
 ## 🛠️ Languages & Tools
