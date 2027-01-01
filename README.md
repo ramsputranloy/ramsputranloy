@@ -30,8 +30,8 @@
   "Status": ["Student & Freelancer"],
   "Company": ["alphacast.id", "Outline Studio"],
   "Languages":["JavaScript", "Python", "TypeScript"],
-  "frameworks": ["ReactJS", "React Native", "Tailwind", "Next.js", "Express.js"]
-  "Backend_api": ["Node.js", "Express.js", "Gemini API KEY"]
+  "frameworks": ["ReactJS", "React Native", "Tailwind", "Express.js"],
+  "Backend_api": ["Node.js", "Express.js", "Gemini API KEY"],
   "Tools": ["Visual Studio Code", "OpenCode", "Codex", "Git", "Github", "Vite", "Vercel"]
 }
 ```
